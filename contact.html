@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>협업·공급 문의 | 퍼플라이트</title>
+<meta name="description" content="퍼플라이트 공동구매·폐쇄몰 공급, 서비스·브랜드 협업 문의">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(15 32 32)'%3E%3Cpath fill='%237542bc' d='M31 8H49Q53 8 53 12V33Q53 56 30 56H15Q11 56 11 52V31Q11 8 31 8Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FBFAFD;color:#1B1426;font-family:'Noto Sans KR',system-ui,sans-serif;word-break:keep-all}
+a{color:#5B2F9C}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid #E7E0F1;background:#FBFAFD}
+.top{max-width:1200px;margin:0 auto;padding:18px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1B1426;font-weight:900;font-size:20px}
+.back{color:#3A3346;text-decoration:none;font-size:15px}
+h1{font-size:40px;font-weight:900;letter-spacing:-.03em;margin:64px 0 12px}
+.lead{font-size:17px;line-height:1.7;color:#3A3346;margin:0 0 36px}
+form{display:flex;flex-direction:column;gap:22px;background:#fff;border:1px solid #E7E0F1;border-radius:20px;padding:36px}
+.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.types label{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 12px;border:1.5px solid #E7E0F1;border-radius:14px;font-weight:700;font-size:15px;cursor:pointer;text-align:center}
+.types input{position:absolute;opacity:0;pointer-events:none}
+.types input:checked+span{color:#fff}
+.types label:has(input:checked){background:#7542BC;border-color:#7542BC;color:#fff}
+.types input:focus-visible+span{outline:3px solid #A579E8;outline-offset:4px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label,.legend{font-size:15px;font-weight:700}
+.req{color:#B0244B;margin-left:4px}
+input[type=text],input[type=email],input[type=tel],textarea{font:inherit;font-size:16px;padding:14px 16px;border:1.5px solid #E7E0F1;border-radius:12px;background:#FBFAFD;color:#1B1426}
+input:focus,textarea:focus{outline:none;border-color:#7542BC;background:#fff}
+textarea{min-height:180px;resize:vertical;line-height:1.6}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.6;color:#3A3346}
+.agree input{width:20px;height:20px;margin-top:2px;accent-color:#7542BC}
+button{font:inherit;min-height:56px;border:0;border-radius:999px;background:#7542BC;color:#fff;font-weight:700;font-size:17px;cursor:pointer}
+button:hover{background:#5B2F9C}
+.note{font-size:14px;color:#5B4F6E;line-height:1.7;margin:16px 0 80px}
+.msg{display:none;padding:16px 18px;border-radius:12px;background:#EFE8F8;color:#3E1E6E;font-size:15px;line-height:1.6}
+footer{border-top:1px solid #E7E0F1;background:#F6F3FA;font-size:13px;color:#5B4F6E}
+footer .in{max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;column-gap:20px;row-gap:4px}
+@media(max-width:640px){.types,.row{grid-template-columns:1fr}form{padding:24px}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+<div class="top">
+<a class="logo" href="./"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(15 32 32)"><path fill="#7542BC" d="M31 8H49Q53 8 53 12V33Q53 56 30 56H15Q11 56 11 52V31Q11 8 31 8Z"></path></g></svg>퍼플라이트</a>
+<a class="back" href="./#contact">← 홈으로</a>
+</div>
+</header>
+
+<main class="wrap">
+<h1>함께 만들 다음 가능성.</h1>
+<p class="lead">공동구매·폐쇄몰 공급, 서비스·브랜드 협업 등 어떤 이야기든 편하게 남겨 주세요. 확인 후 남겨 주신 연락처로 회신드립니다.</p>
+
+<form id="f" novalidate>
+<fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:10px">
+<legend class="legend" style="margin-bottom:10px">문의 유형<span class="req">*</span></legend>
+<div class="types">
+<label><input type="radio" name="type" value="공동구매·폐쇄몰 공급 문의" id="t-supply"><span>공동구매·폐쇄몰 공급</span></label>
+<label><input type="radio" name="type" value="서비스·브랜드 협업 문의" id="t-collab"><span>서비스·브랜드 협업</span></label>
+<label><input type="radio" name="type" value="기타 문의" id="t-etc"><span>기타 문의</span></label>
+</div>
+</fieldset>
+
+<div class="row">
+<div class="field"><label for="company">회사·브랜드명<span class="req">*</span></label><input type="text" id="company" name="company" autocomplete="organization"></div>
+<div class="field"><label for="name">담당자 이름<span class="req">*</span></label><input type="text" id="name" name="name" autocomplete="name"></div>
+</div>
+<div class="row">
+<div class="field"><label for="phone">연락처</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="010-0000-0000"></div>
+<div class="field"><label for="email">이메일<span class="req">*</span></label><input type="email" id="email" name="email" autocomplete="email"></div>
+</div>
+<div class="field"><label for="link">관련 링크 (상품·채널·회사 소개 등)</label><input type="text" id="link" name="link" placeholder="https://"></div>
+<div class="field"><label for="body">문의 내용<span class="req">*</span></label><textarea id="body" name="body" placeholder="상품·서비스 소개, 희망 일정, 예상 수량이나 규모 등을 적어 주세요."></textarea></div>
+
+<label class="agree"><input type="checkbox" id="agree"><span>문의 회신을 위해 회사·브랜드명, 이름, 연락처, 이메일을 수집하며, 문의 처리 후 지체 없이 파기합니다. 이에 동의합니다.<span class="req">*</span></span></label>
+
+<div class="msg" id="msg" role="status" aria-live="polite"></div>
+<button type="submit">문의 보내기</button>
+</form>
+<p class="note">‘문의 보내기’를 누르면 작성하신 내용이 담긴 메일 창이 열립니다. 메일 창이 열리지 않으면 <a href="mailto:hikim@purplelight.co.kr">hikim@purplelight.co.kr</a> 로 직접 보내 주세요.</p>
+</main>
+
+<footer>
+<div class="in">
+<span>상호 퍼플라이트</span><span>대표 김효임</span><span>사업자등록번호 275-18-02887</span><span>이메일 <a href="mailto:hikim@purplelight.co.kr" style="color:#5B4F6E">hikim@purplelight.co.kr</a></span><span>© PURPLELIGHT.</span>
+</div>
+</footer>
+
+<script>
+(function(){
+  var TO='hikim@purplelight.co.kr';
+  var type=new URLSearchParams(location.search).get('type');
+  var map={supply:'t-supply',collab:'t-collab',etc:'t-etc'};
+  if(map[type]) document.getElementById(map[type]).checked=true;
+  var f=document.getElementById('f'), msg=document.getElementById('msg');
+  function v(id){return document.getElementById(id).value.trim();}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=f.querySelector('input[name=type]:checked');
+    var miss=[];
+    if(!t) miss.push('문의 유형');
+    if(!v('company')) miss.push('회사·브랜드명');
+    if(!v('name')) miss.push('담당자 이름');
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))) miss.push('이메일');
+    if(!v('body')) miss.push('문의 내용');
+    if(!document.getElementById('agree').checked) miss.push('개인정보 수집 동의');
+    if(miss.length){msg.style.display='block';msg.textContent='다음 항목을 확인해 주세요: '+miss.join(', ');return;}
+    var subject='[퍼플라이트 '+t.value+'] '+v('company')+' / '+v('name');
+    var body=['문의 유형: '+t.value,'회사·브랜드명: '+v('company'),'담당자: '+v('name'),'연락처: '+(v('phone')||'-'),'이메일: '+v('email'),'관련 링크: '+(v('link')||'-'),'','[문의 내용]',v('body')].join('\n');
+    msg.style.display='block';
+    msg.textContent='메일 창을 여는 중입니다. 메일 앱에서 보내기를 눌러 주세요.';
+    location.href='mailto:'+TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
