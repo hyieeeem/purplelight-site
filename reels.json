@@ -1,8 +1,35 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "accounts": [
-    {"brand": "결그래프", "username": "gyeol_graph", "permalink": "https://www.instagram.com/reel/DgHp7l0DFbU/", "title": "돈은 언제 모일까? 사주로 본 내 재물운", "views": 123},
-    {"brand": "보이스레터", "username": "voice.letter", "permalink": "https://www.instagram.com/reel/DgID4iMjS1N/", "title": "\"나 올해 착한 아이 명단에 없을 거야…\"", "views": 127},
-    {"brand": "오늘하나", "username": "deal_today_one", "permalink": "https://www.instagram.com/reel/DgH-qdCOwFK/", "title": "점심 또 편의점이야…? 🍱", "views": 116}
+    {
+      "brand": "모모랑 이야기퐁",
+      "label": "AI 캐릭터 콘텐츠 실험 · 모모랑 이야기퐁",
+      "username": "momorangstory",
+      "permalink": "https://www.instagram.com/reel/DgAP9PuPVQl/",
+      "title": "안 자고 버텼더니… 눈이 판다가 됐다?! 🐼",
+      "views": 1393,
+      "source": "manual"
+    },
+    {
+      "brand": "결그래프",
+      "username": "gyeol_graph",
+      "permalink": "https://www.instagram.com/reel/DgHp7l0DFbU/",
+      "title": "돈은 언제 모일까? 사주로 본 내 재물운",
+      "views": 123
+    },
+    {
+      "brand": "보이스레터",
+      "username": "voice.letter",
+      "permalink": "https://www.instagram.com/reel/DgID4iMjS1N/",
+      "title": "\"나 올해 착한 아이 명단에 없을 거야…\"",
+      "views": 127
+    },
+    {
+      "brand": "오늘하나",
+      "username": "deal_today_one",
+      "permalink": "https://www.instagram.com/reel/DgH-qdCOwFK/",
+      "title": "점심 또 편의점이야…? 🍱",
+      "views": 116
+    }
   ]
 }

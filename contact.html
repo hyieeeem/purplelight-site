@@ -38,6 +38,7 @@ textarea{min-height:180px;resize:vertical;line-height:1.6}
 button{font:inherit;min-height:56px;border:0;border-radius:999px;background:#7542BC;color:#fff;font-weight:700;font-size:17px;cursor:pointer}
 button:hover{background:#5B2F9C}
 .note{font-size:14px;color:#5B4F6E;line-height:1.7;margin:16px 0 80px}
+footer a{color:#5B4F6E}
 .msg{display:none;padding:16px 18px;border-radius:12px;background:#EFE8F8;color:#3E1E6E;font-size:15px;line-height:1.6}
 footer{border-top:1px solid #E7E0F1;background:#F6F3FA;font-size:13px;color:#5B4F6E}
 footer .in{max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;column-gap:20px;row-gap:4px}
@@ -82,18 +83,31 @@ footer .in{max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wr
 <div class="msg" id="msg" role="status" aria-live="polite"></div>
 <button type="submit">문의 보내기</button>
 </form>
-<p class="note">‘문의 보내기’를 누르면 작성하신 내용이 담긴 메일 창이 열립니다. 메일 창이 열리지 않으면 <a href="mailto:purplelt@gmail.com">purplelt@gmail.com</a> 로 직접 보내 주세요.</p>
+<p class="note">‘문의 보내기’를 누르면 작성하신 내용이 담긴 메일 창이 열립니다. 메일 창이 열리지 않으면 <a href="mailto:cs@purplelight.co.kr">cs@purplelight.co.kr</a> 로 직접 보내 주시거나 <a href="tel:01033280852">010-3328-0852</a> 로 연락 주세요.</p>
 </main>
 
-<footer>
-<div class="in">
-<span>상호 퍼플라이트</span><span>대표 김효임</span><span>사업자등록번호 275-18-02887</span><span>이메일 <a href="mailto:purplelt@gmail.com" style="color:#5B4F6E">purplelt@gmail.com</a></span><span>© PURPLELIGHT.</span>
+<footer style="border-top: 1px solid #E7E0F1; background: #F6F3FA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 36px; display: flex; flex-direction: column; gap: 16px; font-size: 13px; line-height: 1.8; color: #5B4F6E">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(15 32 32)"><path fill="#7542BC" d="M31 8H49Q53 8 53 12V33Q53 56 30 56H15Q11 56 11 52V31Q11 8 31 8Z"></path></g></svg>
+<span style="font-size: 16px; font-weight: 900; color: #1B1426">퍼플라이트</span>
+<span style="color: #5B4F6E">AI 벤처 스튜디오</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="display: flex; flex-wrap: wrap; column-gap: 20px"><span>상호 퍼플라이트</span><span>대표 김효임</span><span>사업자등록번호 275-18-02887</span><span>통신판매업 신고 2026-서울서대문-1178</span></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 20px"><span>주소 서울특별시 서대문구 세검정로1길 95</span></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 20px"><span>고객센터 <a href="tel:01033280852" style="color: #5B4F6E">010-3328-0852</a> · <a href="mailto:cs@purplelight.co.kr" style="color: #5B4F6E">cs@purplelight.co.kr</a></span><span>개인정보 보호책임자 오하나 (실장)</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid #E7E0F1; padding-top: 16px">
+<div style="display: flex; flex-wrap: wrap; column-gap: 20px"><span>운영 중: 결그래프 · 보이스레터 · 오늘하나</span><span>준비 중: 프리뫼르</span></div>
+<span>© PURPLELIGHT. ALL RIGHTS RESERVED.</span>
+</div>
 </div>
 </footer>
 
 <script>
 (function(){
-  var TO='purplelt@gmail.com';
+  var TO='cs@purplelight.co.kr';
   var type=new URLSearchParams(location.search).get('type');
   var map={supply:'t-supply',collab:'t-collab',etc:'t-etc'};
   if(map[type]) document.getElementById(map[type]).checked=true;

@@ -11,9 +11,9 @@ def card(a):
     profile = f"https://www.instagram.com/{a['username']}/"
     return f'''<div style="display: flex; flex-direction: column; gap: 12px">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E7E0F1">
-<iframe src="{link}embed/" title="{html.escape(a['brand'])} 인스타그램 릴스" loading="lazy" scrolling="no" allowtransparency="true" style="display: block; width: 100%; height: 640px; border: 0"></iframe>
+<iframe src="{link}embed/" title="{html.escape(a['brand'])} 인스타그램 릴스" loading="lazy" scrolling="no" allowtransparency="true" style="display: block; width: 100%; height: 560px; border: 0"></iframe>
 </div>
-<a href="{profile}" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 700; color: #7542BC; text-decoration: none">{html.escape(a['brand'])} · @{html.escape(a['username'])} →</a>
+<a href="{profile}" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 700; color: #7542BC; text-decoration: none">{html.escape(a.get('label') or a['brand'])} · @{html.escape(a['username'])} →</a>
 <span style="font-size: 16px; font-weight: 700; line-height: 1.45">{html.escape(a['title'])}</span>
 </div>'''
 
