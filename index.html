@@ -30,7 +30,7 @@ a{color:#5B2F9C}a:hover{color:#3E1E6E}
 @keyframes plsheen{0%,15%{background-position:160% 0;opacity:0}35%{opacity:.4}65%,100%{background-position:-70% 0;opacity:0}}
 @media(prefers-reduced-motion:reduce){.pl-art *,.pl-art{animation:none!important}.pl-glint,.pl-trail,.pl-bead{visibility:hidden}}
 </style>
-<style>html{scroll-behavior:smooth}@media(max-width:800px){section [style*="repeat(5"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}section [style*="repeat(4"],section [style*="repeat(3"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}section [style*="repeat(2"]{grid-template-columns:1fr!important}h1{font-size:44px!important}h2{font-size:30px!important}}@media(max-width:520px){section [style*="repeat("]{grid-template-columns:1fr!important}}</style>
+<style>html{scroll-behavior:smooth}@media(max-width:800px){section [style*="repeat(5"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}section [style*="repeat(4"],section [style*="repeat(3"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}section [style*="repeat(2"]{grid-template-columns:1fr!important}h1{font-size:44px!important}h2{font-size:30px!important}}@media(max-width:800px){.pl-lab{grid-template-columns:1fr!important}}@media(max-width:520px){section [style*="repeat("]{grid-template-columns:1fr!important}}</style>
 </head>
 <body>
 <div style="font-family: 'Noto Sans KR', system-ui, sans-serif; color: #1B1426; background: #FBFAFD; word-break: keep-all">
@@ -222,16 +222,28 @@ a{color:#5B2F9C}a:hover{color:#3E1E6E}
 </div>
 </section>
 
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 24px">
-<a href="https://game.purplelight.co.kr/game" target="_blank" rel="noopener" aria-label="분리배출 게임 해 보기 (새 창)" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; padding: 44px 52px; border-radius: 28px; background: #3E1E6E; color: #FFFFFF; text-decoration: none">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; gap: 10px"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; padding: 5px 10px; border-radius: 999px; background: #F2C46D; color: #3E1E6E">NEW</span><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #D9C8F2">PURPLELIGHT LAB</span></div>
-<span style="font-size: 38px; line-height: 1.3; font-weight: 900; letter-spacing: -0.03em">분리배출, 게임으로 익혀 봐요</span>
-<span style="font-size: 18px; line-height: 1.6; color: #E4D8F5">퍼플라이트가 만든 분리배출 게임이에요. 지금 바로 해 보세요.</span>
-<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 56px; padding: 0 30px; margin-top: 8px; border-radius: 999px; background: #F2C46D; color: #3E1E6E; font-weight: 900; font-size: 17px">분리배출 게임 해 보기 ↗</span>
+<div id="lab" style="max-width: 1200px; margin: 0 auto; padding: 0 32px 24px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.14em; color: #7542BC">PURPLELIGHT LAB · 직접 만든 실험</p>
+<div class="pl-lab" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+<a href="https://game.purplelight.co.kr/game" target="_blank" rel="noopener" aria-label="분리배출 게임 해 보기 (새 창)" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 36px; border-radius: 28px; background: #3E1E6E; color: #FFFFFF; text-decoration: none; min-width: 0">
+<div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; padding: 4px 9px; border-radius: 999px; background: #F2C46D; color: #2B1F4A">NEW</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #D9C8F2">RECYCLE GAME</span></div>
+<span style="font-size: 28px; line-height: 1.3; font-weight: 900; letter-spacing: -0.03em">분리배출, 게임으로 익혀 봐요</span>
+<span style="font-size: 16px; line-height: 1.7; color: #E4D8F5">퍼플라이트가 만든 분리배출 게임이에요. 지금 바로 해 보세요.</span>
+<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; margin-top: 6px; border-radius: 999px; background: #F2C46D; color: #2B1F4A; font-weight: 900; font-size: 16px">분리배출 게임 해 보기 ↗</span>
 </div>
-<div style="flex: 0 1 340px; min-width: 0; display: flex; justify-content: center"><svg width="340" height="190" viewBox="0 0 340 190" role="img" aria-label="종이, 플라스틱, 캔 분리배출함 그림" style="max-width: 100%"><g transform="translate(10 40)"><rect x="0" y="22" width="84" height="104" rx="12" fill="#8E5BD6"></rect><rect x="-6" y="8" width="96" height="18" rx="9" fill="#6B3FB0"></rect><rect x="30" y="0" width="24" height="12" rx="6" fill="#6B3FB0"></rect><text x="42" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF" font-family="Noto Sans KR, sans-serif">종이</text></g><g transform="translate(126 40)"><rect x="0" y="22" width="84" height="104" rx="12" fill="#F2C46D"></rect><rect x="-6" y="8" width="96" height="18" rx="9" fill="#D9A63E"></rect><rect x="30" y="0" width="24" height="12" rx="6" fill="#D9A63E"></rect><text x="42" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF" font-family="Noto Sans KR, sans-serif">플라</text></g><g transform="translate(242 40)"><rect x="0" y="22" width="84" height="104" rx="12" fill="#5FB98E"></rect><rect x="-6" y="8" width="96" height="18" rx="9" fill="#3E9670"></rect><rect x="30" y="0" width="24" height="12" rx="6" fill="#3E9670"></rect><text x="42" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF" font-family="Noto Sans KR, sans-serif">캔</text></g><circle cx="160" cy="18" r="6" fill="#F2C46D"></circle><circle cx="300" cy="22" r="4" fill="#D9C8F2"></circle><circle cx="30" cy="20" r="4" fill="#D9C8F2"></circle></svg></div>
+<div style="flex: none; display: flex; align-items: center"><svg width="150" height="84" viewBox="0 0 340 190" aria-hidden="true"><g transform="translate(10 40)"><rect x="0" y="22" width="84" height="104" rx="12" fill="#8E5BD6"></rect><rect x="-6" y="8" width="96" height="18" rx="9" fill="#6B3FB0"></rect></g><g transform="translate(126 40)"><rect x="0" y="22" width="84" height="104" rx="12" fill="#F2C46D"></rect><rect x="-6" y="8" width="96" height="18" rx="9" fill="#D9A63E"></rect></g><g transform="translate(242 40)"><rect x="0" y="22" width="84" height="104" rx="12" fill="#5FB98E"></rect><rect x="-6" y="8" width="96" height="18" rx="9" fill="#3E9670"></rect></g></svg></div>
 </a>
+<a href="https://rest.purplelight.co.kr/?utm_source=purplelight&amp;utm_medium=homepage" target="_blank" rel="noopener" aria-label="퍼플라이트 겨울 오두막 들어가 보기 (새 창)" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 36px; border-radius: 28px; background: #2B1F4A; color: #FFFFFF; text-decoration: none; min-width: 0">
+<div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; padding: 4px 9px; border-radius: 999px; background: #F2C46D; color: #2B1F4A">NEW</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #D9C8F2">WINTER CABIN</span></div>
+<span style="font-size: 28px; line-height: 1.3; font-weight: 900; letter-spacing: -0.03em">퍼플라이트 겨울 오두막</span>
+<span style="font-size: 16px; line-height: 1.7; color: #E4D8F5">불멍하고, 귤 까고, 눈 구경하고. 말 없이 같이 쉬는 겨울 오두막.</span>
+<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; margin-top: 6px; border-radius: 999px; background: #F2C46D; color: #2B1F4A; font-weight: 900; font-size: 16px">오두막 들어가 보기 ↗</span>
+</div>
+<div style="width: 150px; aspect-ratio: 406 / 720; border-radius: 24px; border: 6px solid #15102A; overflow: hidden; background: #15102A; flex: none"><video src="assets/cabin.mp4" poster="assets/cabin-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover"></video></div>
+</a>
+</div>
 </div>
 <section id="videos" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px">
